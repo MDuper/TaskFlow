@@ -1,0 +1,16 @@
+# Зависимости и результаты сборки
+node_modules/
+dist/
+coverage/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+
+# Логи
+*.log
+
+# WebStorm и macOS
+.idea/
+.DS_Store
